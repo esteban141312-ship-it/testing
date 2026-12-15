@@ -1,4 +1,4 @@
-import {defineconfig} "vitest/config";
+import {defineconfig} from "vitest/config";
 
 export default defineconfig({
     test:{
